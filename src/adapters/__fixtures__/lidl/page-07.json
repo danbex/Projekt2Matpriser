@@ -1,0 +1,2083 @@
+{
+ "type": "search",
+ "version": "v2.0.0",
+ "engine": "ldt-searcher",
+ "id": "eb693e19-6fdf-4cd6-add9-d4a86367ba5a",
+ "locale": "sv_SE",
+ "assortment": "SE",
+ "resultType": "search",
+ "numFound": 427,
+ "offset": 420,
+ "fetchsize": 60,
+ "maxfetchsize": 1000,
+ "items": [
+  {
+   "resultClass": "product",
+   "type": "product",
+   "code": "66000303",
+   "label": "",
+   "url": "",
+   "gridbox": {
+    "country": "SE",
+    "sequence": 1797203408929053,
+    "data": {
+     "ageRestriction": false,
+     "hasColors": false,
+     "awards": [],
+     "brand": {
+      "name": "DUMMYMARKE",
+      "url": "/q/search?q=dummymarke",
+      "showBrand": true
+     },
+     "canonicalPath": "/p/dummymarke-amaryllis-2-stanglad/p66000303",
+     "canonicalUrl": "/p/dummymarke-amaryllis-2-stanglad/p66000303",
+     "category": "NonFood",
+     "dealOfDay": {
+      "active": false
+     },
+     "designTheme": "default",
+     "displayFreeDelivery": false,
+     "energyLabels": [],
+     "erpNumber": "66000303",
+     "flashSales": false,
+     "fullTitle": "DUMMYMARKE Amaryllis, 2-stänglad",
+     "gs1Attributes": [],
+     "guaranteeLabels": [],
+     "havingPrice": true,
+     "havingThreesixty": false,
+     "havingVideos": false,
+     "highlightedSeals": 0,
+     "ians": [
+      "55282"
+     ],
+     "image": "https://www.lidl.se/assets/gcp52c75abaa75941d79d67d6108f1e81a6.png",
+     "image_V1": {
+      "image": "https://www.lidl.se/assets/gcp52c75abaa75941d79d67d6108f1e81a6.png",
+      "accessibility": "Amaryllis i röd och vit färg"
+     },
+     "isLidlGiftCard": false,
+     "isUsedProduct": false,
+     "itemId": 66000303,
+     "keyfacts": {
+      "analyticsCategory": "NonFood",
+      "fullTitle": "DUMMYMARKE Amaryllis, 2-stänglad",
+      "moreDetails": "Ytterligare detaljer",
+      "title": "Amaryllis, 2-stänglad",
+      "wonCategoryPrimary": "Världar i nöd/Mat och nära mat/Blommor & växter/Blommor & växter",
+      "wonCategoryPrimaryPath": "0/17/1732/173210"
+     },
+     "lidlPlus": [],
+     "multipack": false,
+     "nat": "0055282",
+     "online": false,
+     "preventSelling": false,
+     "price": {
+      "currencyCode": "SEK",
+      "currencyCodeSecond": "",
+      "currencySymbol": "kr",
+      "currencySymbolSecond": "",
+      "hasStar": true,
+      "hasVat": false,
+      "price": 59.9,
+      "priceTheme": "white_red",
+      "specialTaxes": [],
+      "variantsHaveDifferentPrices": false
+     },
+     "productId": 66000303,
+     "productType": "RETAIL",
+     "productOrigin": "progress_event",
+     "quickAddToCart": false,
+     "ribbons": [],
+     "renderedTs": 1797203408,
+     "seals": [
+      {
+       "altText": "Blå och gul sigill med texten 'FRÅN SVERIGE' och en böjd rand.",
+       "image": "https://www.lidl.se/assets/gcp8425175ea0ed441ba71b915a85a8fc9d.png"
+      }
+     ],
+     "stockAvailability": {
+      "availabilityIndicator": 0,
+      "badgeInfo": {
+       "badges": [
+        {
+         "text": "I butik 14/12 - 20/12",
+         "type": "IN_STORE_TODAY_DATE_RANGE"
+        }
+       ]
+      },
+      "badgeInfoV2": [
+       {
+        "badges": [
+         {
+          "text": "I butik 14/12 - 20/12",
+          "type": "IN_STORE_TODAY_DATE_RANGE"
+         }
+        ],
+        "validFrom": 1797202800,
+        "validUntil": 1797807599
+       }
+      ],
+      "onlineAvailable": false,
+      "minOrderableQuantity": 1,
+      "backInStockNotification": false,
+      "backInStockNotificationSoldOut": false
+     },
+     "store": true,
+     "storeStartDate": 1797202800,
+     "storeEndDate": 1797807599,
+     "title": "Amaryllis, 2-stänglad",
+     "timezoneId": "Europe/Stockholm"
+    },
+    "productId": 66000303,
+    "meta": {
+     "categoryPaths": [],
+     "campaignPaths": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10108748",
+        "name": "Veckans blommor",
+        "url": "/c/store/veckans-blommor/a10108748"
+       }
+      ]
+     ],
+     "fullTitle": "DUMMYMARKE Amaryllis, 2-stänglad",
+     "ean": "20262518",
+     "retailLists": [
+      [
+       {
+        "id": 60176
+       },
+       {
+        "id": 3598
+       },
+       {
+        "id": 3233
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 58824
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 3598
+       },
+       {
+        "id": 3233
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 58824
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 3598
+       },
+       {
+        "id": 3233
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 58824
+       },
+       {
+        "id": 4013
+       }
+      ]
+     ],
+     "lists": [
+      60176,
+      3598,
+      3233,
+      5817,
+      58824,
+      4013,
+      3598,
+      3233,
+      5817,
+      58824,
+      4013,
+      3598,
+      3233,
+      5817,
+      58824,
+      4013
+     ],
+     "wonCategoryBreadcrumbs": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10068374",
+        "name": "Mat & dryck",
+        "url": "/c/mat-dryck/s10068374"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10071024",
+        "name": "Växter & blommor",
+        "url": "/h/blommor-vaexter/h10071024"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10096743",
+        "name": "Växter & blommor",
+        "url": "/h/blommor-vaexter/h10096743"
+       }
+      ]
+     ],
+     "worldOfNeeds": [
+      {
+       "code": "173210",
+       "isMain": true,
+       "name": "Blommor & växter",
+       "parent": "1732",
+       "superCategories": [
+        {
+         "code": "1732",
+         "name": "Blommor & växter",
+         "parent": "17"
+        },
+        {
+         "code": "17",
+         "name": "Mat och nära mat",
+         "parent": "0"
+        },
+        {
+         "code": "0",
+         "name": "Världar i nöd",
+         "parent": ""
+        }
+       ]
+      }
+     ],
+     "preview": false
+    },
+    "action": "UPDATE",
+    "language": "sv",
+    "eventType": "GRIDBOX",
+    "id": "66000303"
+   }
+  },
+  {
+   "resultClass": "product",
+   "type": "product",
+   "code": "66000602",
+   "label": "",
+   "url": "",
+   "gridbox": {
+    "country": "SE",
+    "sequence": 1796758395520270,
+    "data": {
+     "ageRestriction": false,
+     "hasColors": false,
+     "awards": [],
+     "brand": {
+      "name": "DUMMYMARKE",
+      "url": "/q/search?q=dummymarke",
+      "showBrand": false
+     },
+     "canonicalPath": "/p/julstjarna-xl/p66000602",
+     "canonicalUrl": "/p/julstjarna-xl/p66000602",
+     "category": "P+F",
+     "dealOfDay": {
+      "active": false
+     },
+     "designTheme": "default",
+     "displayFreeDelivery": false,
+     "energyLabels": [],
+     "erpNumber": "66000602",
+     "flashSales": false,
+     "fullTitle": "Julstjärna XL",
+     "gs1Attributes": [],
+     "guaranteeLabels": [],
+     "havingPrice": true,
+     "havingThreesixty": false,
+     "havingVideos": false,
+     "highlightedSeals": 0,
+     "ians": [
+      "935070"
+     ],
+     "image": "https://www.lidl.se/assets/gcpc2fd1cadafa84fc19e256c6eca0ef44c.png",
+     "image_V1": {
+      "image": "https://www.lidl.se/assets/gcpc2fd1cadafa84fc19e256c6eca0ef44c.png",
+      "accessibility": "Julstjärna med röda och rosa blad i kruka"
+     },
+     "isLidlGiftCard": false,
+     "isUsedProduct": false,
+     "itemId": 66000602,
+     "keyfacts": {
+      "analyticsCategory": "P+F",
+      "fullTitle": "Julstjärna XL",
+      "moreDetails": "Ytterligare detaljer",
+      "title": "Julstjärna XL",
+      "wonCategoryPrimary": "Världar i nöd/Mat och nära mat/Blommor & växter/Blommor & växter",
+      "wonCategoryPrimaryPath": "0/17/1732/173210"
+     },
+     "lidlPlus": [],
+     "multipack": false,
+     "nat": "0935070",
+     "online": false,
+     "preventSelling": false,
+     "price": {
+      "currencyCode": "SEK",
+      "currencyCodeSecond": "",
+      "currencySymbol": "kr",
+      "currencySymbolSecond": "",
+      "hasStar": true,
+      "hasVat": false,
+      "price": 79.9,
+      "priceTheme": "white_red",
+      "specialTaxes": [],
+      "variantsHaveDifferentPrices": false
+     },
+     "productId": 66000602,
+     "productType": "RETAIL",
+     "productOrigin": "progress_event",
+     "quickAddToCart": false,
+     "ribbons": [],
+     "renderedTs": 1796758395,
+     "seals": [
+      {
+       "altText": "Blå och gul sigill med texten 'FRÅN SVERIGE' och en böjd rand.",
+       "image": "https://www.lidl.se/assets/gcp8425175ea0ed441ba71b915a85a8fc9d.png"
+      }
+     ],
+     "stockAvailability": {
+      "availabilityIndicator": 0,
+      "badgeInfo": {
+       "badges": [
+        {
+         "text": "I butik 17/12 - 20/12",
+         "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+        }
+       ]
+      },
+      "badgeInfoV2": [
+       {
+        "badges": [
+         {
+          "text": "I butik 17/12 - 20/12",
+          "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+         }
+        ],
+        "validFrom": 1797462000,
+        "validUntil": 1797807599
+       }
+      ],
+      "onlineAvailable": false,
+      "minOrderableQuantity": 1,
+      "backInStockNotification": false,
+      "backInStockNotificationSoldOut": false
+     },
+     "store": false,
+     "storeStartDate": 1797462000,
+     "storeEndDate": 1797807599,
+     "title": "Julstjärna XL",
+     "timezoneId": "Europe/Stockholm"
+    },
+    "productId": 66000602,
+    "meta": {
+     "categoryPaths": [],
+     "campaignPaths": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10108748",
+        "name": "Veckans blommor",
+        "url": "/c/store/veckans-blommor/a10108748"
+       }
+      ]
+     ],
+     "fullTitle": "Julstjärna XL",
+     "ean": "4335619010147",
+     "retailLists": [
+      [
+       {
+        "id": 60176
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 4013
+       }
+      ]
+     ],
+     "lists": [
+      60176,
+      5817,
+      4013,
+      5817,
+      4013,
+      5817,
+      4013
+     ],
+     "wonCategoryBreadcrumbs": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10068374",
+        "name": "Mat & dryck",
+        "url": "/c/mat-dryck/s10068374"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10071024",
+        "name": "Växter & blommor",
+        "url": "/h/blommor-vaexter/h10071024"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10096743",
+        "name": "Växter & blommor",
+        "url": "/h/blommor-vaexter/h10096743"
+       }
+      ]
+     ],
+     "worldOfNeeds": [
+      {
+       "code": "173210",
+       "isMain": true,
+       "name": "Blommor & växter",
+       "parent": "1732",
+       "superCategories": [
+        {
+         "code": "1732",
+         "name": "Blommor & växter",
+         "parent": "17"
+        },
+        {
+         "code": "17",
+         "name": "Mat och nära mat",
+         "parent": "0"
+        },
+        {
+         "code": "0",
+         "name": "Världar i nöd",
+         "parent": ""
+        }
+       ]
+      }
+     ],
+     "preview": false
+    },
+    "action": "UPDATE",
+    "language": "sv",
+    "eventType": "GRIDBOX",
+    "id": "66000602"
+   }
+  },
+  {
+   "resultClass": "product",
+   "type": "product",
+   "code": "66000605",
+   "label": "",
+   "url": "",
+   "gridbox": {
+    "country": "SE",
+    "sequence": 1797434094291726,
+    "data": {
+     "ageRestriction": false,
+     "hasColors": false,
+     "awards": [],
+     "canonicalPath": "/p/fairtrade-bukett-premium/p66000605",
+     "canonicalUrl": "/p/fairtrade-bukett-premium/p66000605",
+     "category": "P+F",
+     "dealOfDay": {
+      "active": false
+     },
+     "designTheme": "default",
+     "displayFreeDelivery": false,
+     "energyLabels": [],
+     "erpNumber": "66000605",
+     "flashSales": false,
+     "fullTitle": "Fairtrade bukett Premium",
+     "gs1Attributes": [],
+     "guaranteeLabels": [],
+     "havingPrice": true,
+     "havingThreesixty": false,
+     "havingVideos": false,
+     "highlightedSeals": 0,
+     "ians": [
+      "145466"
+     ],
+     "image": "https://www.lidl.se/assets/gcp1abb83de7d684de5b95cccfbc468ba8a.png",
+     "image_V1": {
+      "image": "https://www.lidl.se/assets/gcp1abb83de7d684de5b95cccfbc468ba8a.png",
+      "accessibility": "Bukett med rosor och alstromeria i en glasvas"
+     },
+     "isLidlGiftCard": false,
+     "isUsedProduct": false,
+     "itemId": 66000605,
+     "keyfacts": {
+      "analyticsCategory": "P+F",
+      "fullTitle": "Fairtrade bukett Premium",
+      "moreDetails": "Ytterligare detaljer",
+      "title": "Fairtrade bukett Premium",
+      "wonCategoryPrimary": "Världar i nöd/Mat och nära mat/Blommor & växter/Blommor & växter",
+      "wonCategoryPrimaryPath": "0/17/1732/173210"
+     },
+     "lidlPlus": [
+      {
+       "price": {
+        "basePrice": {
+         "prefix": false
+        },
+        "discount": {
+         "discountHasStar": false,
+         "fromNormalPriceForLidlPlus": false,
+         "fromRecommendedPrice": false,
+         "showDiscount": false,
+         "showFrom": false,
+         "showPercentage": false,
+         "showUpTo": false
+        },
+        "hasStar": true,
+        "hasVat": false,
+        "price": 99.9,
+        "priceTheme": "red_yellow",
+        "specialTaxes": [],
+        "superscript": ""
+       },
+       "lidlPlusText": "Med Lidl Plus",
+       "highlightText": "-28%"
+      }
+     ],
+     "multipack": false,
+     "nat": "0145466",
+     "online": false,
+     "preventSelling": false,
+     "price": {
+      "currencyCode": "SEK",
+      "currencyCodeSecond": "",
+      "currencySymbol": "kr",
+      "currencySymbolSecond": "",
+      "hasStar": true,
+      "hasVat": false,
+      "specialTaxes": [],
+      "variantsHaveDifferentPrices": false
+     },
+     "productId": 66000605,
+     "productType": "RETAIL",
+     "productOrigin": "progress_event",
+     "quickAddToCart": false,
+     "ribbons": [],
+     "renderedTs": 1797434094,
+     "seals": [
+      {
+       "altText": "Fairtrade-sigill med texten 'FAIRTRADE'.",
+       "image": "https://www.lidl.se/assets/gcp6fdb3d6adf7d42a98dbde05a26f27e18.png"
+      }
+     ],
+     "stockAvailability": {
+      "availabilityIndicator": 0,
+      "badgeInfo": {
+       "badges": [
+        {
+         "text": "I butik 18/12 - 20/12",
+         "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+        }
+       ]
+      },
+      "badgeInfoV2": [
+       {
+        "badges": [
+         {
+          "text": "I butik 18/12 - 20/12",
+          "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+         }
+        ],
+        "validFrom": 1797548400,
+        "validUntil": 1797807599
+       }
+      ],
+      "onlineAvailable": false,
+      "minOrderableQuantity": 1,
+      "backInStockNotification": false,
+      "backInStockNotificationSoldOut": false
+     },
+     "store": false,
+     "storeStartDate": 1797548400,
+     "storeEndDate": 1797807599,
+     "title": "Fairtrade bukett Premium",
+     "timezoneId": "Europe/Stockholm"
+    },
+    "productId": 66000605,
+    "meta": {
+     "categoryPaths": [],
+     "campaignPaths": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10108581",
+        "name": "Lidl Plus-erbjudanden",
+        "url": "/c/store/lidl-plus-erbjudanden/a10108581"
+       }
+      ],
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10108748",
+        "name": "Veckans blommor",
+        "url": "/c/store/veckans-blommor/a10108748"
+       }
+      ]
+     ],
+     "fullTitle": "Fairtrade bukett Premium",
+     "ean": "4056489090670",
+     "retailLists": [
+      [
+       {
+        "id": 60176
+       },
+       {
+        "id": 60165
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42096
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42096
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42096
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42096
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42097
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 51631
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 51631
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 42098
+       },
+       {
+        "id": 42099
+       },
+       {
+        "id": 51635
+       },
+       {
+        "id": 42101
+       },
+       {
+        "id": 42100
+       },
+       {
+        "id": 51631
+       }
+      ]
+     ],
+     "lists": [
+      60176,
+      60165,
+      42097,
+      42098,
+      42101,
+      42096,
+      42097,
+      42098,
+      42099,
+      51635,
+      51635,
+      42101,
+      42100,
+      42097,
+      42098,
+      42101,
+      42096,
+      42097,
+      42098,
+      42099,
+      51635,
+      51635,
+      42101,
+      42100,
+      42097,
+      42098,
+      42101,
+      42096,
+      42097,
+      42098,
+      42099,
+      51635,
+      51635,
+      42101,
+      42100,
+      42097,
+      42098,
+      42101,
+      42100,
+      42096,
+      42097,
+      42098,
+      42099,
+      51635,
+      51635,
+      42101,
+      42100,
+      42097,
+      42098,
+      42101,
+      42100,
+      42097,
+      42098,
+      42099,
+      51635,
+      51635,
+      42101,
+      42100,
+      42098,
+      42101,
+      42100,
+      42098,
+      42099,
+      51635,
+      51635,
+      42101,
+      42100,
+      42098,
+      42101,
+      42100,
+      42098,
+      42099,
+      51635,
+      51635,
+      42101,
+      42100,
+      42098,
+      42101,
+      42100,
+      42098,
+      42099,
+      51635,
+      51635,
+      42101,
+      42100,
+      51631,
+      42098,
+      42101,
+      42100,
+      42098,
+      42099,
+      51635,
+      42101,
+      42100,
+      51631,
+      42098,
+      42101,
+      42100,
+      42098,
+      42099,
+      51635,
+      42101,
+      42100,
+      51631
+     ],
+     "wonCategoryBreadcrumbs": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10068374",
+        "name": "Mat & dryck",
+        "url": "/c/mat-dryck/s10068374"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10071024",
+        "name": "Växter & blommor",
+        "url": "/h/blommor-vaexter/h10071024"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10096743",
+        "name": "Växter & blommor",
+        "url": "/h/blommor-vaexter/h10096743"
+       }
+      ]
+     ],
+     "worldOfNeeds": [
+      {
+       "code": "173210",
+       "isMain": true,
+       "name": "Blommor & växter",
+       "parent": "1732",
+       "superCategories": [
+        {
+         "code": "1732",
+         "name": "Blommor & växter",
+         "parent": "17"
+        },
+        {
+         "code": "17",
+         "name": "Mat och nära mat",
+         "parent": "0"
+        },
+        {
+         "code": "0",
+         "name": "Världar i nöd",
+         "parent": ""
+        }
+       ]
+      }
+     ],
+     "preview": false
+    },
+    "action": "UPDATE",
+    "language": "sv",
+    "eventType": "GRIDBOX",
+    "id": "66000605"
+   }
+  },
+  {
+   "resultClass": "product",
+   "type": "product",
+   "code": "66000606",
+   "label": "",
+   "url": "",
+   "gridbox": {
+    "country": "SE",
+    "sequence": 1796923808209985,
+    "data": {
+     "ageRestriction": false,
+     "hasColors": false,
+     "awards": [],
+     "brand": {
+      "name": "DUMMYMARKE",
+      "url": "/q/search?q=dummymarke",
+      "showBrand": false
+     },
+     "canonicalPath": "/p/hyacint-3-lokar/p66000606",
+     "canonicalUrl": "/p/hyacint-3-lokar/p66000606",
+     "category": "P+F",
+     "dealOfDay": {
+      "active": false
+     },
+     "designTheme": "default",
+     "displayFreeDelivery": false,
+     "energyLabels": [],
+     "erpNumber": "66000606",
+     "flashSales": false,
+     "fullTitle": "Hyacint 3 lökar",
+     "gs1Attributes": [],
+     "guaranteeLabels": [],
+     "havingPrice": true,
+     "havingThreesixty": false,
+     "havingVideos": false,
+     "highlightedSeals": 0,
+     "ians": [
+      "58206"
+     ],
+     "image": "https://www.lidl.se/assets/gcpbb32314b69cb484ba7f64b8bc8839df4.png",
+     "image_V1": {
+      "image": "https://www.lidl.se/assets/gcpbb32314b69cb484ba7f64b8bc8839df4.png",
+      "accessibility": "Hyacinter i krukor i färgerna blått, rosa och vitt"
+     },
+     "isLidlGiftCard": false,
+     "isUsedProduct": false,
+     "itemId": 66000606,
+     "keyfacts": {
+      "analyticsCategory": "P+F",
+      "fullTitle": "Hyacint 3 lökar",
+      "moreDetails": "Ytterligare detaljer",
+      "title": "Hyacint 3 lökar",
+      "wonCategoryPrimary": "Världar i nöd/Mat och nära mat/Blommor & växter/Blommor & växter",
+      "wonCategoryPrimaryPath": "0/17/1732/173210"
+     },
+     "lidlPlus": [],
+     "multipack": false,
+     "nat": "0058206",
+     "online": false,
+     "preventSelling": false,
+     "price": {
+      "currencyCode": "SEK",
+      "currencyCodeSecond": "",
+      "currencySymbol": "kr",
+      "currencySymbolSecond": "",
+      "hasStar": true,
+      "hasVat": false,
+      "price": 39.9,
+      "priceTheme": "white_red",
+      "specialTaxes": [],
+      "variantsHaveDifferentPrices": false
+     },
+     "productId": 66000606,
+     "productType": "RETAIL",
+     "productOrigin": "progress_event",
+     "quickAddToCart": false,
+     "ribbons": [],
+     "renderedTs": 1796923808,
+     "seals": [
+      {
+       "altText": "Blå och gul sigill med texten 'FRÅN SVERIGE' och en böjd rand.",
+       "image": "https://www.lidl.se/assets/gcp8425175ea0ed441ba71b915a85a8fc9d.png"
+      }
+     ],
+     "stockAvailability": {
+      "availabilityIndicator": 0,
+      "badgeInfo": {
+       "badges": [
+        {
+         "text": "I butik 17/12 - 20/12",
+         "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+        }
+       ]
+      },
+      "badgeInfoV2": [
+       {
+        "badges": [
+         {
+          "text": "I butik 17/12 - 20/12",
+          "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+         }
+        ],
+        "validFrom": 1797462000,
+        "validUntil": 1797807599
+       }
+      ],
+      "onlineAvailable": false,
+      "minOrderableQuantity": 1,
+      "backInStockNotification": false,
+      "backInStockNotificationSoldOut": false
+     },
+     "store": false,
+     "storeStartDate": 1797462000,
+     "storeEndDate": 1797807599,
+     "title": "Hyacint 3 lökar",
+     "timezoneId": "Europe/Stockholm"
+    },
+    "productId": 66000606,
+    "meta": {
+     "categoryPaths": [],
+     "campaignPaths": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10108748",
+        "name": "Veckans blommor",
+        "url": "/c/store/veckans-blommor/a10108748"
+       }
+      ]
+     ],
+     "fullTitle": "Hyacint 3 lökar",
+     "ean": "20311667",
+     "retailLists": [
+      [
+       {
+        "id": 60176
+       },
+       {
+        "id": 13486
+       },
+       {
+        "id": 3690
+       },
+       {
+        "id": 3598
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 13729
+       },
+       {
+        "id": 13486
+       },
+       {
+        "id": 3690
+       },
+       {
+        "id": 3598
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 13729
+       },
+       {
+        "id": 13486
+       },
+       {
+        "id": 58824
+       },
+       {
+        "id": 3598
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 13729
+       },
+       {
+        "id": 13486
+       },
+       {
+        "id": 58824
+       },
+       {
+        "id": 3598
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 13729
+       },
+       {
+        "id": 13486
+       },
+       {
+        "id": 58824
+       },
+       {
+        "id": 5817
+       },
+       {
+        "id": 4013
+       },
+       {
+        "id": 13729
+       }
+      ]
+     ],
+     "lists": [
+      60176,
+      13486,
+      3690,
+      3598,
+      5817,
+      4013,
+      13729,
+      13486,
+      3690,
+      3598,
+      5817,
+      4013,
+      13729,
+      13486,
+      58824,
+      3598,
+      5817,
+      4013,
+      13729,
+      13486,
+      58824,
+      3598,
+      5817,
+      4013,
+      13729,
+      13486,
+      58824,
+      5817,
+      4013,
+      13729
+     ],
+     "wonCategoryBreadcrumbs": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10068374",
+        "name": "Mat & dryck",
+        "url": "/c/mat-dryck/s10068374"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10071024",
+        "name": "Växter & blommor",
+        "url": "/h/blommor-vaexter/h10071024"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10096743",
+        "name": "Växter & blommor",
+        "url": "/h/blommor-vaexter/h10096743"
+       }
+      ]
+     ],
+     "worldOfNeeds": [
+      {
+       "code": "173210",
+       "isMain": true,
+       "name": "Blommor & växter",
+       "parent": "1732",
+       "superCategories": [
+        {
+         "code": "1732",
+         "name": "Blommor & växter",
+         "parent": "17"
+        },
+        {
+         "code": "17",
+         "name": "Mat och nära mat",
+         "parent": "0"
+        },
+        {
+         "code": "0",
+         "name": "Världar i nöd",
+         "parent": ""
+        }
+       ]
+      }
+     ],
+     "preview": false
+    },
+    "action": "UPDATE",
+    "language": "sv",
+    "eventType": "GRIDBOX",
+    "id": "66000606"
+   }
+  },
+  {
+   "resultClass": "product",
+   "type": "product",
+   "code": "66000713",
+   "label": "",
+   "url": "",
+   "gridbox": {
+    "country": "SE",
+    "sequence": 1797250294629132,
+    "data": {
+     "ageRestriction": false,
+     "hasColors": false,
+     "awards": [],
+     "brand": {
+      "name": "MATRIKET",
+      "url": "/q/search?q=matriket",
+      "showBrand": true
+     },
+     "canonicalPath": "/p/matriket-julskinka-med-svaal/p66000713",
+     "canonicalUrl": "/p/matriket-julskinka-med-svaal/p66000713",
+     "category": "Food",
+     "dealOfDay": {
+      "active": false
+     },
+     "designTheme": "default",
+     "displayFreeDelivery": false,
+     "energyLabels": [],
+     "erpNumber": "66000713",
+     "flashSales": false,
+     "fullTitle": "MATRIKET Julskinka med svål",
+     "gs1Attributes": [],
+     "guaranteeLabels": [],
+     "havingPrice": true,
+     "havingThreesixty": false,
+     "havingVideos": false,
+     "highlightedSeals": 0,
+     "ians": [
+      "7000452"
+     ],
+     "image": "https://www.lidl.se/assets/gcp6e0953741ee24ec8b4912b174cca5cc6.png",
+     "image_V1": {
+      "image": "https://www.lidl.se/assets/gcp6e0953741ee24ec8b4912b174cca5cc6.png"
+     },
+     "isLidlGiftCard": false,
+     "isUsedProduct": false,
+     "itemId": 66000713,
+     "keyfacts": {
+      "analyticsCategory": "Food",
+      "fullTitle": "MATRIKET Julskinka med svål",
+      "moreDetails": "Ytterligare detaljer",
+      "title": "Julskinka med svål",
+      "wonCategoryPrimary": "Världar i nöd/Mat och nära mat/Kött & fågel/Fläskkött",
+      "wonCategoryPrimaryPath": "0/17/1738/173812"
+     },
+     "lidlPlus": [
+      {
+       "price": {
+        "basePrice": {
+         "prefix": false,
+         "text": "/kg (Ca 3 kg)"
+        },
+        "discount": {
+         "discountHasStar": false,
+         "fromNormalPriceForLidlPlus": false,
+         "fromRecommendedPrice": false,
+         "showDiscount": false,
+         "showFrom": false,
+         "showPercentage": false,
+         "showUpTo": false
+        },
+        "hasStar": true,
+        "hasVat": false,
+        "price": 44.92,
+        "priceTheme": "red_yellow",
+        "specialTaxes": [],
+        "superscript": ""
+       },
+       "lidlPlusText": "Med Lidl Plus",
+       "highlightText": "-25%"
+      }
+     ],
+     "multipack": false,
+     "nat": "0006613",
+     "online": false,
+     "preventSelling": false,
+     "price": {
+      "currencyCode": "SEK",
+      "currencyCodeSecond": "",
+      "currencySymbol": "kr",
+      "currencySymbolSecond": "",
+      "hasStar": true,
+      "hasVat": false,
+      "specialTaxes": [],
+      "variantsHaveDifferentPrices": false
+     },
+     "productId": 66000713,
+     "productType": "RETAIL",
+     "productOrigin": "progress_event",
+     "quickAddToCart": false,
+     "ribbons": [],
+     "renderedTs": 1797250294,
+     "seals": [],
+     "stockAvailability": {
+      "availabilityIndicator": 0,
+      "badgeInfo": {
+       "badges": [
+        {
+         "text": "I butik 21/12 - 27/12",
+         "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+        }
+       ]
+      },
+      "badgeInfoV2": [
+       {
+        "badges": [
+         {
+          "text": "I butik 21/12 - 27/12",
+          "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+         }
+        ],
+        "validFrom": 1797807600,
+        "validUntil": 1798412399
+       }
+      ],
+      "onlineAvailable": false,
+      "minOrderableQuantity": 1,
+      "backInStockNotification": false,
+      "backInStockNotificationSoldOut": false
+     },
+     "store": false,
+     "storeStartDate": 1797807600,
+     "storeEndDate": 1798412399,
+     "title": "Julskinka med svål",
+     "timezoneId": "Europe/Stockholm"
+    },
+    "productId": 66000713,
+    "meta": {
+     "categoryPaths": [],
+     "campaignPaths": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10109167",
+        "name": "Måndag-söndag",
+        "url": "/c/store/mandag-soendag/a10109167"
+       }
+      ],
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10109170",
+        "name": "Lidl Plus-erbjudanden",
+        "url": "/c/store/lidl-plus-erbjudanden/a10109170"
+       }
+      ]
+     ],
+     "fullTitle": "MATRIKET Julskinka med svål",
+     "ean": "2300045200000",
+     "retailLists": [
+      [
+       {
+        "id": 62151
+       },
+       {
+        "id": 62154
+       }
+      ]
+     ],
+     "lists": [
+      62151,
+      62154
+     ],
+     "wonCategoryBreadcrumbs": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10068374",
+        "name": "Mat & dryck",
+        "url": "/c/mat-dryck/s10068374"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10095752",
+        "name": "Kött & fågel",
+        "url": "/h/koett-fagel/h10095752"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10095755",
+        "name": "Fläskkött",
+        "url": "/h/flaeskkoett/h10095755"
+       }
+      ]
+     ],
+     "worldOfNeeds": [
+      {
+       "code": "173812",
+       "isMain": true,
+       "name": "Fläskkött",
+       "parent": "1738",
+       "superCategories": [
+        {
+         "code": "1738",
+         "name": "Kött & fågel",
+         "parent": "17"
+        },
+        {
+         "code": "17",
+         "name": "Mat och nära mat",
+         "parent": "0"
+        },
+        {
+         "code": "0",
+         "name": "Världar i nöd",
+         "parent": ""
+        }
+       ]
+      }
+     ],
+     "preview": false
+    },
+    "action": "UPDATE",
+    "language": "sv",
+    "eventType": "GRIDBOX",
+    "id": "66000713"
+   }
+  },
+  {
+   "resultClass": "product",
+   "type": "product",
+   "code": "66000720",
+   "label": "",
+   "url": "",
+   "gridbox": {
+    "country": "SE",
+    "sequence": 1797293660208118,
+    "data": {
+     "ageRestriction": false,
+     "hasColors": false,
+     "awards": [],
+     "brand": {
+      "name": "MATRIKET",
+      "url": "/q/search?q=matriket",
+      "showBrand": true
+     },
+     "canonicalPath": "/p/matriket-farsk-kycklinglaarfile/p66000720",
+     "canonicalUrl": "/p/matriket-farsk-kycklinglaarfile/p66000720",
+     "category": "Food",
+     "dealOfDay": {
+      "active": false
+     },
+     "designTheme": "default",
+     "displayFreeDelivery": false,
+     "energyLabels": [],
+     "erpNumber": "66000720",
+     "flashSales": false,
+     "fullTitle": "MATRIKET Färsk kycklinglårfilé",
+     "gs1Attributes": [],
+     "guaranteeLabels": [],
+     "havingPrice": true,
+     "havingThreesixty": false,
+     "havingVideos": false,
+     "highlightedSeals": 0,
+     "ians": [
+      "7002877"
+     ],
+     "image": "https://www.lidl.se/assets/gcp7dfb83a865ce4852ab64dfdb44f39a22.png",
+     "image_V1": {
+      "image": "https://www.lidl.se/assets/gcp7dfb83a865ce4852ab64dfdb44f39a22.png",
+      "accessibility": "Matriket svensk kycklinglårfilé i XXL-förpackning"
+     },
+     "isLidlGiftCard": false,
+     "isUsedProduct": false,
+     "itemId": 66000720,
+     "keyfacts": {
+      "analyticsCategory": "Food",
+      "fullTitle": "MATRIKET Färsk kycklinglårfilé",
+      "moreDetails": "Ytterligare detaljer",
+      "title": "Färsk kycklinglårfilé",
+      "wonCategoryPrimary": "Världar i nöd/Mat och nära mat/Kött & fågel/Fjäderfä",
+      "wonCategoryPrimaryPath": "0/17/1738/173810"
+     },
+     "lidlPlus": [],
+     "multipack": false,
+     "nat": "7002877",
+     "online": false,
+     "preventSelling": false,
+     "price": {
+      "currencyCode": "SEK",
+      "currencyCodeSecond": "",
+      "currencySymbol": "kr",
+      "currencySymbolSecond": "",
+      "hasStar": true,
+      "hasVat": false,
+      "packaging": {
+       "text": "1 kg"
+      },
+      "price": 109,
+      "priceTheme": "white_red",
+      "specialTaxes": [],
+      "variantsHaveDifferentPrices": false
+     },
+     "productId": 66000720,
+     "productType": "RETAIL",
+     "productOrigin": "progress_event",
+     "quickAddToCart": false,
+     "ribbons": [],
+     "renderedTs": 1797293660,
+     "seals": [
+      {
+       "altText": "Termometerikon som indikerar en medeltemperatur.",
+       "image": "https://www.lidl.se/assets/gcp41d4d3e05ef840efb2447b4507332b0b.png"
+      },
+      {
+       "altText": "Blå sigill med gul fågel och rött hjärta, text 'SVENSK FÅGEL'.",
+       "image": "https://www.lidl.se/assets/gcp06719186410e42e6a892b82fd395e41d.png"
+      }
+     ],
+     "stockAvailability": {
+      "availabilityIndicator": 0,
+      "badgeInfo": {
+       "badges": [
+        {
+         "text": "I butik 21/12 - 27/12",
+         "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+        }
+       ]
+      },
+      "badgeInfoV2": [
+       {
+        "badges": [
+         {
+          "text": "I butik 21/12 - 27/12",
+          "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+         }
+        ],
+        "validFrom": 1797807600,
+        "validUntil": 1798412399
+       }
+      ],
+      "onlineAvailable": false,
+      "minOrderableQuantity": 1,
+      "backInStockNotification": false,
+      "backInStockNotificationSoldOut": false
+     },
+     "store": false,
+     "storeStartDate": 1797807600,
+     "storeEndDate": 1798412399,
+     "title": "Färsk kycklinglårfilé",
+     "timezoneId": "Europe/Stockholm"
+    },
+    "productId": 66000720,
+    "meta": {
+     "categoryPaths": [],
+     "campaignPaths": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10109167",
+        "name": "Måndag-söndag",
+        "url": "/c/store/mandag-soendag/a10109167"
+       }
+      ]
+     ],
+     "fullTitle": "MATRIKET Färsk kycklinglårfilé",
+     "ean": "7313940047596",
+     "retailLists": [
+      [
+       {
+        "id": 62151
+       },
+       {
+        "id": 8792
+       },
+       {
+        "id": 13394
+       },
+       {
+        "id": 59802
+       }
+      ]
+     ],
+     "lists": [
+      62151,
+      8792,
+      13394,
+      59802
+     ],
+     "wonCategoryBreadcrumbs": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10068374",
+        "name": "Mat & dryck",
+        "url": "/c/mat-dryck/s10068374"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10095752",
+        "name": "Kött & fågel",
+        "url": "/h/koett-fagel/h10095752"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10095753",
+        "name": "Fågel",
+        "url": "/h/fjaederfae/h10095753"
+       }
+      ]
+     ],
+     "worldOfNeeds": [
+      {
+       "code": "173810",
+       "isMain": true,
+       "name": "Fjäderfä",
+       "parent": "1738",
+       "superCategories": [
+        {
+         "code": "1738",
+         "name": "Kött & fågel",
+         "parent": "17"
+        },
+        {
+         "code": "17",
+         "name": "Mat och nära mat",
+         "parent": "0"
+        },
+        {
+         "code": "0",
+         "name": "Världar i nöd",
+         "parent": ""
+        }
+       ]
+      }
+     ],
+     "preview": false
+    },
+    "action": "UPDATE",
+    "language": "sv",
+    "eventType": "GRIDBOX",
+    "id": "66000720"
+   }
+  },
+  {
+   "resultClass": "product",
+   "type": "product",
+   "code": "66000792",
+   "label": "",
+   "url": "",
+   "gridbox": {
+    "country": "SE",
+    "sequence": 1797250298856573,
+    "data": {
+     "ageRestriction": false,
+     "hasColors": false,
+     "awards": [],
+     "brand": {
+      "name": "DAFGÅRDS",
+      "url": "/q/search?q=dafg%C3%A5rds",
+      "showBrand": true
+     },
+     "canonicalPath": "/p/dafgaards-janssons-frestelse/p66000792",
+     "canonicalUrl": "/p/dafgaards-janssons-frestelse/p66000792",
+     "category": "Food",
+     "dealOfDay": {
+      "active": false
+     },
+     "designTheme": "default",
+     "displayFreeDelivery": false,
+     "energyLabels": [],
+     "erpNumber": "66000792",
+     "flashSales": false,
+     "fullTitle": "DAFGÅRDS Janssons frestelse",
+     "gs1Attributes": [],
+     "guaranteeLabels": [],
+     "havingPrice": true,
+     "havingThreesixty": false,
+     "havingVideos": false,
+     "highlightedSeals": 0,
+     "ians": [
+      "7001956"
+     ],
+     "image": "https://www.lidl.se/assets/gcp76f426e529734fe398d6fd109b9cbcb8.png",
+     "image_V1": {
+      "image": "https://www.lidl.se/assets/gcp76f426e529734fe398d6fd109b9cbcb8.png",
+      "accessibility": "Förpackning av Dafgårds Janssons Frestelse"
+     },
+     "isLidlGiftCard": false,
+     "isUsedProduct": false,
+     "itemId": 66000792,
+     "keyfacts": {
+      "analyticsCategory": "Food",
+      "fullTitle": "DAFGÅRDS Janssons frestelse",
+      "moreDetails": "Ytterligare detaljer",
+      "title": "Janssons frestelse",
+      "wonCategoryPrimary": "Världar i nöd/Mat och nära mat/Djupfryst mat (Djupfryst mat)/Färdigmat från frysdisk",
+      "wonCategoryPrimaryPath": "0/17/1716/171612"
+     },
+     "lidlPlus": [],
+     "multipack": false,
+     "nat": "0008102",
+     "online": false,
+     "preventSelling": false,
+     "price": {
+      "basePrice": {
+       "prefix": false,
+       "text": "61,50 kr/kg"
+      },
+      "currencyCode": "SEK",
+      "currencyCodeSecond": "",
+      "currencySymbol": "kr",
+      "currencySymbolSecond": "",
+      "hasStar": true,
+      "hasVat": false,
+      "packaging": {
+       "text": "600 g"
+      },
+      "price": 36.9,
+      "priceTheme": "white_red",
+      "specialTaxes": [],
+      "variantsHaveDifferentPrices": false
+     },
+     "productId": 66000792,
+     "productType": "RETAIL",
+     "productOrigin": "progress_event",
+     "quickAddToCart": false,
+     "ribbons": [],
+     "renderedTs": 1797250298,
+     "seals": [],
+     "stockAvailability": {
+      "availabilityIndicator": 0,
+      "badgeInfo": {
+       "badges": [
+        {
+         "text": "I butik 21/12 - 27/12",
+         "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+        }
+       ]
+      },
+      "badgeInfoV2": [
+       {
+        "badges": [
+         {
+          "text": "I butik 21/12 - 27/12",
+          "type": "IN_STORE_FROM_FUTURE_DATE_RANGE"
+         }
+        ],
+        "validFrom": 1797807600,
+        "validUntil": 1798412399
+       }
+      ],
+      "onlineAvailable": false,
+      "minOrderableQuantity": 1,
+      "backInStockNotification": false,
+      "backInStockNotificationSoldOut": false
+     },
+     "store": false,
+     "storeStartDate": 1797807600,
+     "storeEndDate": 1798412399,
+     "title": "Janssons frestelse",
+     "timezoneId": "Europe/Stockholm"
+    },
+    "productId": 66000792,
+    "meta": {
+     "categoryPaths": [],
+     "campaignPaths": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10109167",
+        "name": "Måndag-söndag",
+        "url": "/c/store/mandag-soendag/a10109167"
+       }
+      ]
+     ],
+     "fullTitle": "DAFGÅRDS Janssons frestelse",
+     "ean": "7310960007906",
+     "retailLists": [
+      [
+       {
+        "id": 62151
+       }
+      ]
+     ],
+     "lists": [
+      62151
+     ],
+     "wonCategoryBreadcrumbs": [
+      [
+       {
+        "hiddenCategory": false,
+        "id": "10068374",
+        "name": "Mat & dryck",
+        "url": "/c/mat-dryck/s10068374"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10071049",
+        "name": "Fryst",
+        "url": "/h/djupfryst-mat-djupfryst-mat/h10071049"
+       },
+       {
+        "hiddenCategory": false,
+        "id": "10096201",
+        "name": "Frysta färdigrätter",
+        "url": "/h/faerdigmat-fran-frysdisk/h10096201"
+       }
+      ]
+     ],
+     "worldOfNeeds": [
+      {
+       "code": "171612",
+       "isMain": true,
+       "name": "Färdigmat från frysdisk",
+       "parent": "1716",
+       "superCategories": [
+        {
+         "code": "1716",
+         "name": "Djupfryst mat (Djupfryst mat)",
+         "parent": "17"
+        },
+        {
+         "code": "17",
+         "name": "Mat och nära mat",
+         "parent": "0"
+        },
+        {
+         "code": "0",
+         "name": "Världar i nöd",
+         "parent": ""
+        }
+       ]
+      }
+     ],
+     "preview": false
+    },
+    "action": "UPDATE",
+    "language": "sv",
+    "eventType": "GRIDBOX",
+    "id": "66000792"
+   }
+  }
+ ]
+}
