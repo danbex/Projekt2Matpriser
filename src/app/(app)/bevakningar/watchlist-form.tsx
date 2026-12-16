@@ -133,7 +133,7 @@ export function WatchlistForm({ id, initial }: Props) {
   );
 }
 
-const INPUT = "w-full rounded border border-zinc-300 px-2 py-1.5";
+const INPUT = "w-full rounded border border-zinc-300 px-2 py-1.5 text-base sm:text-sm";
 
 function Field({ label, error, children }: { label: string; error?: string; children: React.ReactNode }) {
   return (

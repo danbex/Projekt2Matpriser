@@ -1,7 +1,16 @@
 # Matpriser
 
-A personal web app that reads Lidl's weekly offers and (soon) compares them with a watchlist.
+A personal web app that reads Lidl's weekly offers and compares them with a watchlist.
 UI in Swedish; code and docs in English. Domain terms: `GLOSSARY.md`. Decisions: `docs/adr/`.
+
+## Setup
+
+1. `npm install`
+2. Copy `.env.example` to `.env` and set `MATPRISER_PASSWORD` (the login password) and
+   `MATPRISER_SESSION_SECRET` (32+ random characters; the file shows how to create one).
+
+Every page except `/login` requires logging in. A login lasts 180 days per device;
+changing `MATPRISER_SESSION_SECRET` logs out every device.
 
 ## Commands
 
