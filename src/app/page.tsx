@@ -37,7 +37,7 @@ async function WeeklyReport() {
         </p>
       )}
 
-      {!hasItems ? (
+      {!lastFetchedAt ? null : !hasItems ? (
         <p className="mt-6 rounded-lg bg-zinc-50 p-4 text-zinc-700">
           Du har inga bevakningar ännu.{" "}
           <Link href="/bevakningar" className="underline">

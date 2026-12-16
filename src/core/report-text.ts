@@ -1,15 +1,10 @@
-import type { Unit } from "../domain/offer";
-import { formatKronor } from "../domain/unit-price";
+import { formatUnitPrice } from "../domain/unit-price";
 import type { ReportEntry, WeeklyReport } from "./service";
-
-function unitPrice(ore: number, unit: Unit): string {
-  return `${formatKronor(ore)}/${unit}`;
-}
 
 function entryLine({ item, offers }: ReportEntry): string {
   const [best, ...others] = offers;
-  let line = `  ${item.name}: ${best.title}${best.memberOnly ? " ⭐" : ""} ${unitPrice(best.unitPrice, best.unit)}`;
-  line += ` (målpris ${unitPrice(item.targetPrice, item.unit)})`;
+  let line = `  ${item.name}: ${best.title}${best.memberOnly ? " ⭐" : ""} ${formatUnitPrice(best.unitPrice, best.unit)}`;
+  line += ` (målpris ${formatUnitPrice(item.targetPrice, item.unit)})`;
   if (others.length > 0) line += ` +${others.length} till`;
   return line;
 }

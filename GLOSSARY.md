@@ -18,5 +18,6 @@ Domain terms for Matpriser. Code and docs are in English; the UI is in Swedish (
 | **Match** | An offer whose title contains a search word, none of the exclude words, matches the brand if given, and has the same unit. |
 | **Good price** (Bra pris 🔥) | A match with unit price ≤ target price. |
 | **Over target** | A match with unit price > target price. |
+| **Weekly report** (Veckans rapport) | The watchlist grouped for the current offer week: Good price, Over target, and Not on offer (no match this week). Each matched item lists its matches cheapest first. |
 | **Fetch** | Running `npm run fetch`: pull this week's offers from every configured store, store them, and print a summary of matches. |
 | **Amount** | Money stored as integer öre (2990 = 29,90 kr). |

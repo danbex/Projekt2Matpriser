@@ -6,8 +6,8 @@ import type { StoredOffer } from "@/core/service";
 import { getCoreService } from "@/server/core";
 import {
   formValuesFrom,
+  matchCriteriaOf,
   parseWatchlistForm,
-  splitWords,
   type WatchlistFormErrors,
   type WatchlistFormValues,
 } from "@/ui/watchlist-form";
@@ -39,12 +39,7 @@ export async function deleteWatchlistItem(data: FormData): Promise<void> {
 
 /** This week's offers matching the form as typed so far, cheapest first. */
 export async function previewWatchlistMatches(values: WatchlistFormValues): Promise<StoredOffer[]> {
-  const searchWords = splitWords(values.searchWords);
-  if (searchWords.length === 0) return [];
-  return getCoreService().previewMatches({
-    searchWords,
-    excludeWords: splitWords(values.excludeWords),
-    brand: values.brand.trim() || null,
-    unit: values.unit,
-  });
+  const criteria = matchCriteriaOf(values);
+  if (criteria.searchWords.length === 0) return [];
+  return getCoreService().previewMatches(criteria);
 }

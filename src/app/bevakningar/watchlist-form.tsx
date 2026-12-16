@@ -3,9 +3,8 @@
 import Link from "next/link";
 import { useActionState, useEffect, useState } from "react";
 import type { StoredOffer } from "@/core/service";
-import { parseSwedishAmount } from "@/domain/unit-price";
 import { formatKronor, formatUnitPrice } from "@/ui/format";
-import { UNITS, type WatchlistFormValues } from "@/ui/watchlist-form";
+import { parseTargetPrice, UNITS, type WatchlistFormValues } from "@/ui/watchlist-form";
 import { previewWatchlistMatches, saveWatchlistItem, type SaveState } from "./actions";
 
 const PREVIEW_DELAY_MS = 250;
@@ -36,7 +35,7 @@ export function WatchlistForm({ id, initial }: Props) {
   const set = (key: keyof WatchlistFormValues) => (e: { target: { value: string } }) =>
     setValues((v) => ({ ...v, [key]: e.target.value }));
   const { errors } = state;
-  const target = parseSwedishAmount(values.targetPrice) ?? -1;
+  const target = parseTargetPrice(values.targetPrice) ?? -1;
 
   return (
     <section className="mt-6 rounded-lg border border-zinc-200 p-4">

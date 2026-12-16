@@ -19,6 +19,11 @@ export function formatKronor(ore: number): string {
   return rest === 0 ? `${kronor} kr` : `${kronor},${String(rest).padStart(2, "0")} kr`;
 }
 
+/** 15920, "kg" → "159,20 kr/kg" */
+export function formatUnitPrice(ore: number, unit: Unit): string {
+  return `${formatKronor(ore)}/${unit}`;
+}
+
 function toUnit(text: string): Unit | null {
   const t = text.toLowerCase();
   if (t === "kg") return "kg";

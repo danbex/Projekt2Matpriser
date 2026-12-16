@@ -130,6 +130,11 @@ export function createCoreService({ db, fetcher, now = () => new Date(), store =
     return lastRun?.finishedAt ?? null;
   }
 
+  /** All watchlist items, in Swedish alphabetical order. */
+  function watchlist(): WatchlistItem[] {
+    return db.select().from(watchlistItems).all().sort(byName);
+  }
+
   /** The watchlist grouped by this week's matches, each group in Swedish name order. */
   function weeklyReport(): WeeklyReport {
     const week = weekOf(now());
@@ -142,11 +147,11 @@ export function createCoreService({ db, fetcher, now = () => new Date(), store =
       overTarget: [],
       notOnOffer: [],
     };
-    for (const item of db.select().from(watchlistItems).all().sort(byName)) {
-      const found = weekOffers.filter((offer) => matches(offer, item)).sort(cheapestFirst);
-      if (found.length === 0) report.notOnOffer.push(item);
-      else if (found[0].unitPrice <= item.targetPrice) report.goodPrice.push({ item, offers: found });
-      else report.overTarget.push({ item, offers: found });
+    for (const item of watchlist()) {
+      const itemMatches = weekOffers.filter((offer) => matches(offer, item)).sort(cheapestFirst);
+      if (itemMatches.length === 0) report.notOnOffer.push(item);
+      else if (itemMatches[0].unitPrice <= item.targetPrice) report.goodPrice.push({ item, offers: itemMatches });
+      else report.overTarget.push({ item, offers: itemMatches });
     }
     return report;
   }
@@ -236,9 +241,7 @@ export function createCoreService({ db, fetcher, now = () => new Date(), store =
     },
 
     /** All watchlist items, in Swedish alphabetical order. */
-    listWatchlist(): WatchlistItem[] {
-      return db.select().from(watchlistItems).all().sort(byName);
-    },
+    listWatchlist: watchlist,
 
     /** All fetch runs, newest first. */
     listFetchRuns(): FetchRun[] {

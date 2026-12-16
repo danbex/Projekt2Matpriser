@@ -1,6 +1,6 @@
 import type { Unit } from "@/domain/offer";
 import { formatKronor, parseSwedishAmount } from "@/domain/unit-price";
-import type { WatchlistInput, WatchlistItem } from "@/domain/watchlist";
+import type { MatchCriteria, WatchlistInput, WatchlistItem } from "@/domain/watchlist";
 
 /** The Bevakning form's fields as text, as typed by the owner. */
 export type WatchlistFormValues = {
@@ -64,6 +64,22 @@ export function formValuesOf(item: WatchlistItem): WatchlistFormValues {
   };
 }
 
+/** Target price text ("59,80", "59,80 kr") → öre, or null when not a positive amount. */
+export function parseTargetPrice(text: string): number | null {
+  const ore = parseSwedishAmount(text.replace(/\s*kr.*$/i, ""));
+  return ore !== null && ore > 0 ? ore : null;
+}
+
+/** The fields that decide matches, as typed so far. For the live preview. */
+export function matchCriteriaOf(values: WatchlistFormValues): MatchCriteria {
+  return {
+    searchWords: splitWords(values.searchWords),
+    excludeWords: splitWords(values.excludeWords),
+    brand: values.brand.trim() || null,
+    unit: values.unit,
+  };
+}
+
 export type ParsedWatchlistForm =
   | { ok: true; input: WatchlistInput }
   | { ok: false; errors: WatchlistFormErrors };
@@ -73,21 +89,14 @@ export function parseWatchlistForm(values: WatchlistFormValues): ParsedWatchlist
   const errors: WatchlistFormErrors = {};
   const name = values.name.trim();
   if (name === "") errors.name = "Ange ett namn.";
-  const searchWords = splitWords(values.searchWords);
-  if (searchWords.length === 0) errors.searchWords = "Ange minst ett sökord.";
-  const targetPrice = parseSwedishAmount(values.targetPrice.replace(/\s*kr.*$/i, ""));
-  if (targetPrice === null || targetPrice <= 0) errors.targetPrice = "Ange målpriset i kronor, t.ex. 59,80.";
+  const criteria = matchCriteriaOf(values);
+  if (criteria.searchWords.length === 0) errors.searchWords = "Ange minst ett sökord.";
+  const targetPrice = parseTargetPrice(values.targetPrice);
+  if (targetPrice === null) errors.targetPrice = "Ange målpriset i kronor, t.ex. 59,80.";
   if (!isUnit(values.unit)) errors.unit = "Välj kg, l eller st.";
   if (Object.keys(errors).length > 0 || targetPrice === null) return { ok: false, errors };
   return {
     ok: true,
-    input: {
-      name,
-      searchWords,
-      excludeWords: splitWords(values.excludeWords),
-      brand: values.brand.trim() || null,
-      unit: values.unit,
-      targetPrice,
-    },
+    input: { name, ...criteria, targetPrice },
   };
 }

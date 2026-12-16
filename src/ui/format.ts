@@ -1,12 +1,6 @@
-import type { Unit } from "@/domain/offer";
-import { formatKronor } from "@/domain/unit-price";
+import { formatKronor, formatUnitPrice } from "@/domain/unit-price";
 
-export { formatKronor };
-
-/** 15920, "kg" → "159,20 kr/kg" */
-export function formatUnitPrice(ore: number, unit: Unit): string {
-  return `${formatKronor(ore)}/${unit}`;
-}
+export { formatKronor, formatUnitPrice };
 
 const DAY = new Intl.DateTimeFormat("sv-SE", { day: "numeric", month: "short", timeZone: "UTC" });
 
