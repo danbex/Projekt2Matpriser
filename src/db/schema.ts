@@ -69,3 +69,16 @@ export const fetchRuns = sqliteTable("fetch_runs", {
   status: text("status", { enum: ["running", "ok", "failed"] }).notNull(),
   error: text("error"),
 });
+
+/** A product the owner follows (Bevakning). Word lists are JSON arrays of text. */
+export const watchlistItems = sqliteTable("watchlist_items", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  name: text("name").notNull(),
+  searchWords: text("search_words", { mode: "json" }).$type<string[]>().notNull(),
+  excludeWords: text("exclude_words", { mode: "json" }).$type<string[]>().notNull(),
+  brand: text("brand"),
+  unit: text("unit", { enum: ["kg", "l", "st"] }).notNull(),
+  /** Target unit price in öre per unit. */
+  targetPrice: integer("target_price").notNull(),
+  createdAt: text("created_at").notNull(),
+});

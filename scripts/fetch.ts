@@ -1,5 +1,6 @@
 /**
- * `npm run fetch`: fetches this week's offers and prints a Swedish summary.
+ * `npm run fetch`: fetches this week's offers and prints a Swedish summary,
+ * ending with the watchlist report.
  * Exits with a non-zero code when the fetch fails.
  */
 import { DEFAULT_DB_FILE, openDb } from "../src/db/client";
@@ -10,6 +11,8 @@ async function main() {
   try {
     const result = await service.runFetch();
     console.log(result.message);
+    console.log();
+    console.log(result.watchlistMessage);
   } catch (err) {
     if (!(err instanceof FetchFailedError)) throw err;
     console.error(`Hämtningen misslyckades: ${err.message}`);
